@@ -1,0 +1,53 @@
+📧 Smart Email Classifier (NLP Project)
+🚀 Overview
+
+This project is a Smart Email Classification System built using Natural Language Processing (NLP) and Machine Learning.
+
+It classifies emails into multiple categories:
+
+Work
+Personal
+Promotions
+Spam
+Social
+
+The system also provides:
+
+✅ Confidence score
+✅ Reason (keywords)
+✅ Priority detection
+✅ Single & Multiple email classification
+📁 Project Structure
+email_classifier_project/
+│
+├── app.py                # Streamlit UI
+├── model.py              # ML model
+├── generate_data.py      # Dataset generator
+├── emails.csv            # Dataset (auto-generated)
+├── requirements.txt      # Dependencies
+└── README.md             # Documentation
+⚙️ Requirements
+
+Install Python libraries:
+
+pip install -r requirements.txt
+
+
+📊 Step 1: Generate Dataset
+Run the dataset generator to create a large dataset:
+python generate_data.py
+👉 This will create:
+emails.csv (1000+ rows)
+
+
+🧠 Step 2: Train Model
+No separate step required —
+Model automatically trains when you run the app using:
+TF-IDF Vectorization
+Multinomial Naive Bayes
+
+▶️ Step 3: Run the Application
+streamlit run app.py
+👉 Open in browser:
+
+http://localhost:8501
